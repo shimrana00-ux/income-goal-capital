@@ -1,17 +1,27 @@
 # Income Goal Capital Planner
 
-A free, browser-based financial analysis tool built as part of the **Eleanor Ridge** independent product portfolio.
+**Free standalone income-goal capital calculator** by [Eleanor Ridge](https://github.com/shimrana00-ux).
 
-## Live application
+Estimate how much capital is required to generate a target annual income at a given yield assumption.
 
-https://eleanor-ridge-strategies-engine.base44.app/portfolio/extra-apps/income-goal-capital/
+**Live tool:** [https://shimrana00-ux.github.io/income-goal-capital/](https://shimrana00-ux.github.io/income-goal-capital/)
 
-## Use
+## Formula
 
-Open `index.html` in a modern browser. Inputs and calculations run locally in the browser. Review the on-page assumptions and educational limitations before interpreting outputs.
+```
+Required Capital = Target Annual Income ÷ Assumed Yield
+```
 
-## Access
+## Features
+- Instant capital requirement estimate
+- Clean modern interface
+- 100% client-side
 
-- No subscription or paywall.
-- No brokerage connection or trade execution.
-- Source repository: https://github.com/shimrana00-ux/income-goal-capital
+## Disclaimer
+For educational purposes only. This is not financial advice. Yields are not guaranteed and capital can decline in value. Taxes, fees, inflation, and sequence risk all matter in real planning.
+
+## License
+MIT — see [LICENSE](LICENSE)
+
+---
+Part of the [Eleanor Ridge](https://github.com/shimrana00-ux) free tools suite.
